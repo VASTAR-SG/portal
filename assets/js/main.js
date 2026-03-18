@@ -211,13 +211,6 @@ function showFormSuccess(formEl) {
   }
 }
 
-// ── Active nav link style injection ──────────────────────
-(function injectNavActiveStyle() {
-  const style = document.createElement('style');
-  style.textContent = `.nav-link.active { color: var(--orange) !important; }`;
-  document.head.appendChild(style);
-})();
-
 // ── Prefers reduced motion ────────────────────────────────
 if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
   document.querySelectorAll('.reveal').forEach(el => {
